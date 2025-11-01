@@ -1,9 +1,9 @@
 package org.example.cronometro;
 
 public class Usuario {
-    private String nombre;
-    private int edad;
-    private String ciudad;
+    private final String nombre;
+    private final int edad;
+    private final String ciudad;
 
     public Usuario(String nombre, int edad, String ciudad) {
         this.nombre = nombre;
